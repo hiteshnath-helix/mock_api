@@ -1,0 +1,79 @@
+{
+  "data": {
+    "values": [
+      {
+        "owner": {
+          "id": 1,
+          "name": "Stephen Fleming",
+          "title": null,
+          "username": "sfleming",
+          "last_name": "Fleming",
+          "first_name": "Stephen",
+          "profile_img": null
+        },
+        "source": "HelixDoc",
+        "status": "new",
+        "patient": {
+          "age": 35,
+          "name": "James Anderson",
+          "gender": "Male",
+          "initials": "JA",
+          "profile_img": null
+        },
+        "lead_code": "LT-0001-100",
+        "submission_date": "2025-10-12"
+      },
+      {
+        "owner": {
+          "id": 1,
+          "name": "Stephen Fleming",
+          "title": null,
+          "username": "sfleming",
+          "last_name": "Fleming",
+          "first_name": "Stephen",
+          "profile_img": null
+        },
+        "source": "Web Ad",
+        "status": "new",
+        "patient": {
+          "age": 39,
+          "name": "Mark Boucher",
+          "gender": "Male",
+          "initials": "MB",
+          "profile_img": null
+        },
+        "lead_code": "LT-0001-105",
+        "submission_date": "2025-10-10"
+      },
+      {
+        "owner": {
+          "id": 2,
+          "name": "Kevin Peterson",
+          "title": null,
+          "username": "kpetersen",
+          "last_name": "Peterson",
+          "first_name": "Kevin",
+          "profile_img": null
+        },
+        "source": "Web Ad",
+        "status": "booked",
+        "patient": {
+          "age": 42,
+          "name": "Andrew Flintoff",
+          "gender": "Female",
+          "initials": "AF",
+          "profile_img": null
+        },
+        "lead_code": "LT-0001-108",
+        "submission_date": "2025-10-05"
+      }
+    ],
+    "pagination": {
+      "more": false,
+      "page": 1,
+      "total": 3,
+      "per_page": 10
+    }
+  },
+  "status": true
+}
